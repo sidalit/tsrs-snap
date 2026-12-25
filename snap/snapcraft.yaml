@@ -4,13 +4,29 @@ version: '0.25.0'
 title: tsrs
 summary: TypeScript compiler and language server written in Rust
 description: |
-  tsrs checks TypeScript projects, emits JavaScript and declarations, and
-  provides incremental builds, watch mode and a language server.
-  The TypeScript standard library declarations are included.
+  tsrs is a TypeScript compiler and language server written in Rust. It checks
+  TypeScript projects, emits JavaScript and declarations, and provides
+  incremental builds and watch mode.
 
-  Run tsrs --noEmit in a project directory to check its types, or use
-  tsrs -p tsconfig.json to compile it. Projects and dependencies must be
-  in non-hidden home directories or connected removable storage.
+  **Requirements**
+
+  Install the dependencies of your project first, with its usual package
+  manager.
+
+  **Getting started**
+
+  Check the types of a project, or compile it:
+
+     cd ~/my-project
+     tsrs --noEmit
+     tsrs -p tsconfig.json
+
+  In an editor that accepts a custom language server command, use
+  /snap/bin/tsrs --lsp --stdio.
+
+  **Access**
+
+  tsrs can use projects in your home directory.
 license: Apache-2.0
 grade: stable
 confinement: strict
