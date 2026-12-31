@@ -1,6 +1,6 @@
 name: tsrs
 base: core26
-version: '7.1.0'
+version: '7.1.1'
 title: tsrs
 summary: TypeScript compiler and language server written in Rust
 description: |
